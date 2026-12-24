@@ -1,0 +1,13 @@
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#eef1f6; color:#182033; font:1rem/1.5 system-ui, sans-serif; padding:1rem; }
+main { max-width:26rem; margin:2rem auto; background:#fff; padding:1.5rem; border-radius:12px; }
+form { display:flex; flex-direction:column; }
+label { margin-top:.6rem; font-weight:600; }
+input { font:inherit; padding:.55rem; border:2px solid #c2cada; border-radius:6px; }
+input.invalid { border-color:#b42318; background:#fff4f3; }
+input.valid { border-color:#18794e; }
+small { color:#b42318; min-height:1.3rem; }
+.weak { color:#b42318; }
+.medium { color:#9a6700; }
+.strong, #success { color:#18794e; }
+button { font:inherit; margin:.8rem 0; padding:.65rem; border:0; border-radius:6px; background:#2b4acb; color:#fff; cursor:pointer; }

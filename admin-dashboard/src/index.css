@@ -1,0 +1,4 @@
+body { background:#f4f6f9; }
+.min-w-0 { min-width:0; }
+.nav-link { color:#dee2e6; }
+@media (min-width:768px) { .sidebar { width:14rem; flex-shrink:0; } }

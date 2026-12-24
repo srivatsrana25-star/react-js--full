@@ -1,0 +1,13 @@
+* { box-sizing:border-box; margin:0; padding:0; }
+body { min-height:100vh; background:#dcebf7; color:#13283d; font:1rem/1.5 system-ui, sans-serif; padding:1rem; }
+main { max-width:28rem; margin:2rem auto; text-align:center; }
+form { display:flex; gap:.5rem; margin:1rem 0; }
+input { flex:1; min-width:0; font:inherit; padding:.6rem; border:1px solid #9db6cc; border-radius:8px; }
+button { font:inherit; padding:.6rem 1.1rem; border:0; border-radius:8px; background:#1b5e96; color:#fff; cursor:pointer; }
+button:disabled { opacity:.6; }
+.error { color:#a61b1b; }
+.card { background:#fff; border-radius:14px; padding:1.5rem; }
+.temp { font-size:3.5rem; font-weight:700; }
+dl { display:flex; justify-content:space-between; margin-top:1rem; }
+dt { color:#53687c; font-size:.9rem; }
+dd { font-weight:600; }

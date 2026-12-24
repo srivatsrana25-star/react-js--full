@@ -1,0 +1,30 @@
+/* Mobile-first, then tablet and desktop */
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#f2f4f3; color:#1c2421; font:1rem/1.5 system-ui, sans-serif; }
+button, input { font:inherit; }
+button { cursor:pointer; border:1px solid #0f6b5c; background:#fff; color:#0f6b5c; border-radius:6px; padding:.4rem .9rem; }
+.header { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.8rem; padding:.8rem 1rem; background:#0f6b5c; color:#fff; }
+.logo { font-size:1.6rem; font-weight:800; color:#ffd166; text-decoration:none; }
+.header input { order:3; width:100%; border:0; border-radius:6px; padding:.6rem .9rem; }
+.links { display:flex; gap:1rem; }
+.links a { color:#fff; text-decoration:none; }
+.categories { display:flex; gap:.5rem; overflow-x:auto; padding:.8rem 1rem; background:#fff; }
+.categories button[aria-pressed="true"] { background:#0f6b5c; color:#fff; }
+main { max-width:75rem; margin:auto; padding:1rem; }
+.banner { display:flex; align-items:center; justify-content:space-between; gap:.5rem; min-height:11rem; padding:1rem; border-radius:12px; color:#fff; text-align:center; }
+.banner h1 { font-size:clamp(1.6rem, 6vw, 3rem); }
+h2 { margin:1.5rem 0 .8rem; }
+.grid { display:grid; grid-template-columns:repeat(2, 1fr); gap:.8rem; }
+.card { display:flex; flex-direction:column; align-items:flex-start; gap:.4rem; background:#fff; border-radius:10px; padding:.8rem; }
+.image { width:100%; aspect-ratio:1; display:grid; place-items:center; font-size:4rem; background:#eef3f1; border-radius:8px; }
+.card h3 { font-size:1rem; }
+.rating { background:#1f7a3d; color:#fff; border-radius:4px; padding:0 .4rem; font-size:.85rem; }
+.off { color:#1f7a3d; }
+.card button { margin-top:auto; width:100%; }
+footer { display:grid; grid-template-columns:repeat(3, 1fr); gap:1rem; margin-top:2rem; padding:2rem 1rem; background:#1c2421; color:#dfe7e4; }
+footer small { grid-column:1 / -1; }
+@media (min-width:600px) {
+  .grid { grid-template-columns:repeat(3, 1fr); }
+  .header input { order:0; width:auto; flex:1; }
+}
+@media (min-width:1000px) { .grid { grid-template-columns:repeat(4, 1fr); } }

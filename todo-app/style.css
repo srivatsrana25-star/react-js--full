@@ -1,0 +1,13 @@
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#eef2f7; color:#172033; font:1rem/1.5 system-ui, sans-serif; padding:1rem; }
+main { max-width:34rem; margin:2rem auto; background:#fff; padding:1.5rem; border-radius:12px; }
+form, li { display:flex; align-items:center; gap:.5rem; }
+input:not([type="checkbox"]) { flex:1; min-width:0; font:inherit; padding:.5rem; border:1px solid #b9c3d6; border-radius:6px; }
+button { font:inherit; padding:.45rem .8rem; border:0; border-radius:6px; background:#2b4acb; color:#fff; cursor:pointer; }
+button[data-action="delete"] { background:#b42318; }
+#error { color:#b42318; min-height:1.5rem; margin:.3rem 0; }
+ul { list-style:none; }
+li { padding:.6rem 0; border-bottom:1px solid #e1e6ef; }
+li span { flex:1; overflow-wrap:anywhere; }
+li.completed span { text-decoration:line-through; color:#6b7488; }
+#count { margin-top:1rem; color:#566076; }

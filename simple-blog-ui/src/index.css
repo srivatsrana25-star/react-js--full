@@ -1,0 +1,8 @@
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:#f3f2f8; color:#211f2e; font:1rem/1.6 system-ui, sans-serif; padding:1rem; }
+main { max-width:42rem; margin:2rem auto; }
+.list { display:grid; gap:1rem; }
+h1 { margin-bottom:1rem; }
+.card { display:flex; flex-direction:column; align-items:flex-start; gap:.7rem; background:#fff; padding:1.5rem; border-radius:12px; }
+small { color:#646075; }
+button { font:inherit; padding:.45rem 1rem; border:0; border-radius:6px; background:#5b3fa8; color:#fff; cursor:pointer; }
